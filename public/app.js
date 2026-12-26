@@ -2432,7 +2432,7 @@ function lineRow(item, index) {
       <td><input type="text" data-f="sku" value="${esc(item.sku || '')}"></td>
       <td><select data-f="category">${categoryOptions(item.category)}</select></td>
       <td><select data-f="menu_section_id">${menuSectionOptions(item.menu_section_id)}</select></td>
-      <td class="num"><input type="number" step="0.001" data-f="quantity" value="${item.quantity ?? 0}"></td>
+      <td class="num"><input type="number" step="any" data-f="quantity" value="${item.quantity ?? 0}"></td>
       <td><input type="text" data-f="unit" value="${esc(item.unit || '')}"></td>
       <td class="num"><input type="number" step="0.0001" data-f="unit_price" value="${item.unit_price ?? 0}"></td>
       <td class="num"><input type="number" step="0.01" data-f="extended_price" value="${item.extended_price ?? 0}"></td>
